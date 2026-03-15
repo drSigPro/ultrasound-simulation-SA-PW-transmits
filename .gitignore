@@ -1,0 +1,15 @@
+# Results (large HDF5 files)
+Results_compounded/
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
